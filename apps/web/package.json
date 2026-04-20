@@ -1,0 +1,11 @@
+{
+  "name": "@maxslip/web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "node -e \"console.log('web scaffold only')\"",
+    "build": "node -e \"console.log('web scaffold only')\"",
+    "typecheck": "node -e \"process.exit(0)\"",
+    "lint": "node -e \"process.exit(0)\""
+  }
+}
